@@ -40,3 +40,7 @@ release ships.
 
 - `bash`, `curl`
 - (optional, for a nicer menu) `whiptail` or `dialog`
+
+## License
+
+[MIT](LICENSE)
